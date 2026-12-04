@@ -1,7 +1,11 @@
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/lebahclipper/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/lebahclipper/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 # The World in One Day — Thursday 3 December 2026
 
 Entry for make.fun's **"Sum up 3 December's world news in one image"**
-(`news-image-20261203`). An AI judge compares images two at a time and picks
+([news-image-20261203](https://make.fun/bounty/news-image-20261203)). An AI judge compares images two at a time and picks
 the one that best sums up the day's world news.
 
 ## The image
